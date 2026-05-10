@@ -1,0 +1,147 @@
+/* Estilos generales */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #eef4f1;
+    color: #333;
+    line-height: 1.8;
+}
+
+/* Encabezado */
+
+header {
+    background-color: #16692a;
+    color: white;
+    padding: 30px;
+    text-align: center;
+}
+
+/* Navegación */
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+
+    list-style: none;
+
+    padding: 0;
+    margin-top: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #357c2d;
+}
+
+/* Secciones */
+
+section {
+    background-color: white;
+    margin: 30px;
+    padding: 25px;
+    border-radius: 15px;
+
+    /* sombra */
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Sección de presentación */
+.presentacion-contenedor {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+/* Texto de presentación */
+.texto-presentacion {
+    flex: 1;
+    min-width: 300px;
+}
+
+/* Imagen de presentación */
+.imagen-presentacion img{
+    width: 320px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 20px;
+}
+
+
+/* Títulos */
+
+h2 {
+    color: #357c2d;
+}
+
+/* Lista */
+
+ul li {
+    margin-bottom: 10px;
+}
+
+/* Galería */
+
+#galeria {
+    text-align: center;
+}
+
+#galeria img {
+    width: 250px;
+    height: 300px;
+    object-fit: cover;
+
+    margin: 10px;
+
+    border-radius: 15px;
+
+    transition: transform 0.3s ease;
+}
+
+/* Animación al pasar mouse */
+
+#galeria img:hover {
+    transform: scale(1.05);
+}
+
+/* Pie de página */
+footer {
+    background-color: #43bd62;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+/* Responsive para celular */
+
+@media (max-width: 768px) {
+
+    nav li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .presentacion-contenedor {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .imagen-presentacion img {
+        width: 90%;
+    }
+
+    #galeria img {
+        width: 90%;
+        height: auto;
+    }
+}
